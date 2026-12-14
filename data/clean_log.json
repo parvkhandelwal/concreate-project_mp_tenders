@@ -1,0 +1,18 @@
+[
+  {
+    "rule": "input_rows",
+    "rows_affected": 94
+  },
+  {
+    "rule": "drop_duplicate_tender_id",
+    "rows_affected": 0
+  },
+  {
+    "rule": "usable_rows",
+    "rows_affected": 93
+  },
+  {
+    "rule": "flag_extreme_ratio",
+    "rows_affected": 8
+  }
+]
