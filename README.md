@@ -26,3 +26,6 @@ Real-data pilot using MP Tender Portal dataset from 2024 and 2025.
 .\.venv\Scripts\streamlit.exe run app.py
 ```
 The dataset has no total-bid-count field, so competition prediction is skipped.
+
+## Model URL
+http://192.168.1.45:8501/
