@@ -1,6 +1,6 @@
 # MP Tender Bid Intelligence
 
-Real-data pilot using MP Tender screenshots from 2024 and 2025.
+Real-data pilot using MP Tender Portal dataset from 2024 and 2025.
 
 ## Setup
 1. `py -3.12 -m venv .venv`
