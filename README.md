@@ -28,4 +28,4 @@ Real-data pilot using MP Tender Portal dataset from 2024 and 2025.
 The dataset has no total-bid-count field, so competition prediction is skipped.
 
 ## Model URL
-http://192.168.1.45:8501/
+https://concreate-projectmptenders-dz6zgvgyt3lbwltptvuihr.streamlit.app/
